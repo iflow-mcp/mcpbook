@@ -1,10 +1,10 @@
 {
-  "name": "gitbook-mcp-server",
+  "name": "@iflow-mcp/mcpbook",
   "version": "1.0.0",
   "description": "MCP server for GitBook integration",
   "main": "dist/index.js",
   "bin": {
-    "gitbook-mcp-server": "dist/index.js",
+    "mcpbook": "dist/index.js",
     "create-gitbook-mcp": "scripts/create-mcp.js"
   },
   "engines": {
